@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { CATEGORIES, CONTACT } from "@/lib/products";
 import { useT } from "@/lib/i18n";
-import logo from "@/assets/emtex-logo.png";
+import logoAsset from "@/assets/emtex-logo.png.asset.json";
 
 export function SiteFooter() {
   const t = useT();
@@ -10,10 +10,10 @@ export function SiteFooter() {
       <div className="container-page grid gap-10 py-16 md:grid-cols-4">
         <div className="md:col-span-2">
           <img
-  src={logo}
-  alt="EMTEX Machinery"
-  className="h-12 w-auto"
-/>
+            src={logoAsset.url}
+            alt="EMTEX Machinery"
+            className="h-12 w-auto"
+          />
           <p className="mt-4 max-w-md text-sm text-white/65">{t("footer.about")}</p>
         </div>
         <div>
