@@ -13,14 +13,14 @@ import heroAg from "@/assets/hero/hero-agricultural.png";
 import heroRockBreaker from "@/assets/hero/hero-rock-breaker.png";
 import heroCreamMachine from "@/assets/hero/hero-cream-machine.png";
 import heroSnowflake from "@/assets/hero/hero-snowflake-ice.png";
-import clientHeatOnn from "@/assets/clients/heat-onn.png";
-import clientVinpat from "@/assets/clients/vinpat.png"; 
-import clientHvf from "@/assets/clients/hvf-agency.png";
-import clientHariOm from "@/assets/clients/hari-om.png";
 import clientAkaal from "@/assets/clients/akaal.png";
 import clientCreature from "@/assets/clients/creature-industry.png";
-import clientSonar from "@/assets/clients/sonar.png";
 import clientGtc from "@/assets/clients/gtc.png";
+import clientHariOm from "@/assets/clients/hari-om.png";
+import clientHeatOnn from "@/assets/clients/heat-onn.png";
+import clientHvf from "@/assets/clients/hvf-agency.png";
+import clientSonar from "@/assets/clients/sonar.png";
+import clientVinpat from "@/assets/clients/vinpat.png";
 import whyBannerImg from "@/assets/guardian-care.png.asset.json";
 import {
   YoutubeIcon,
@@ -29,7 +29,7 @@ import {
 } from "@/components/social-icons";
 import type { ComponentType, SVGProps } from "react";
 
-import justdialLogo from "@/assets/social/justdial.png.asset.json";
+import justdialLogo from "@/assets/social/justdial.png";
 
 type SocialItem = {
   name: string;
@@ -47,19 +47,19 @@ const SOCIALS: SocialItem[] = [
     name: "Justdial",
     handle: "Emtex Machinery",
     href: "https://www.justdial.com/Delhi/Emtex-Machinery-Pvt-Ltd-in-Jhandewalan/group?trkid=2309831455&term=Emtex%20mavhinery",
-    imgSrc: justdialLogo.url,
+    imgSrc: justdialLogo,
   },
 ];
 
-const CATEGORY_VISUALS: Record<Category, { img: string; Icon: ComponentType<{ className?: string }> }> = {
-  agricultural: { img: heroAg.url, Icon: Leaf },
-  industrial: { img: heroIndustrial.url, Icon: Cog },
-  food: { img: heroFood.url, Icon: Wheat },
-  bakery: { img: heroBakery.url, Icon: Cookie },
-  "ice-cream": { img: heroCreamMachine.url, Icon: IceCream },
-  "snowflake-ice": { img: heroSnowflake.url, Icon: IceCream },
-  "rock-breakers": { img: heroRockBreaker.url, Icon: Wrench },
-  compressors: { img: heroCompressors.url, Icon: Wind },
+const CATEGORY_VISUALS = {
+  agricultural: { img: heroAg, Icon: Leaf },
+  industrial: { img: heroIndustrial, Icon: Cog },
+  food: { img: heroFood, Icon: Wheat },
+  bakery: { img: heroBakery, Icon: Cookie },
+  "ice-cream": { img: heroCreamMachine, Icon: IceCream },
+  "snowflake-ice": { img: heroSnowflake, Icon: IceCream },
+  "rock-breakers": { img: heroRockBreaker, Icon: Wrench },
+  compressors: { img: heroCompressors, Icon: Wind },
 };
 
 type HeroSlide = {
@@ -73,14 +73,53 @@ type HeroSlide = {
 };
 
 const HERO_SLIDES: HeroSlide[] = [
-  { key: "industrial", image: heroIndustrial.url, category: "industrial" },
-  { key: "agricultural", image: heroAg.url, category: "agricultural", objectPosition: "88% center" },
-  { key: "food", image: heroFood.url, category: "food", objectPosition: "88% center" },
-  { key: "bakery", image: heroBakery.url, category: "bakery", objectPosition: "88% center" },
-  { key: "ice-cream", image: heroCreamMachine.url, category: "ice-cream", objectPosition: "85% 30%" },
-  { key: "snowflake-ice", image: heroSnowflake.url, category: "snowflake-ice", objectPosition: "88% center" },
-  { key: "rock-breakers", image: heroRockBreaker.url, category: "rock-breakers", objectPosition: "88% center" },
-  { key: "compressors", image: heroCompressors.url, category: "compressors", objectPosition: "82% center" },
+  {
+    key: "industrial",
+    image: heroIndustrial,
+    category: "industrial",
+  },
+  {
+    key: "agricultural",
+    image: heroAg,
+    category: "agricultural",
+    objectPosition: "88% center",
+  },
+  {
+    key: "food",
+    image: heroFood,
+    category: "food",
+    objectPosition: "88% center",
+  },
+  {
+    key: "bakery",
+    image: heroBakery,
+    category: "bakery",
+    objectPosition: "88% center",
+  },
+  {
+    key: "ice-cream",
+    image: heroCreamMachine,
+    category: "ice-cream",
+    objectPosition: "85% 30%",
+  },
+  {
+    key: "snowflake-ice",
+    image: heroSnowflake,
+    category: "snowflake-ice",
+    objectPosition: "88% center",
+  },
+  {
+    key: "rock-breakers",
+    image: heroRockBreaker,
+    category: "rock-breakers",
+    objectPosition: "88% center",
+  },
+  {
+    key: "compressors",
+    image: heroCompressors,
+    category: "compressors",
+    objectPosition: "82% center",
+  },
 ];
 
 
@@ -493,7 +532,7 @@ function Home() {
                 <div aria-hidden className="absolute -inset-3 rounded-3xl bg-brand-gradient opacity-30 blur-2xl" />
                 <div className="relative overflow-hidden rounded-2xl border border-white/10 shadow-elegant ring-1 ring-white/5">
                   <img
-                    src={whyBannerImg.url}
+                    src={whyBannerImg}
                     alt="EMTEX engineering and service team"
                     loading="lazy"
                     className="h-full w-full object-cover"
