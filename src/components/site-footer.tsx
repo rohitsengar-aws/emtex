@@ -9,10 +9,10 @@ export function SiteFooter() {
     <footer className="bg-[oklch(0.13_0.02_260)] text-white/80">
       <div className="container-page grid gap-10 py-16 md:grid-cols-4">
         <div className="md:col-span-2">
-      <img
+          <img
   src={logo}
   alt="EMTEX Machinery"
-  className={`w-auto transition-all duration-300 ${scrolled ? "h-12" : "h-16"}`}
+  className="h-12 w-auto"
 />
           <p className="mt-4 max-w-md text-sm text-white/65">{t("footer.about")}</p>
         </div>
