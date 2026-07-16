@@ -5,22 +5,22 @@ import { CATEGORIES, type Category } from "@/lib/products";
 import { useT } from "@/lib/i18n";
 import { Reveal } from "@/components/reveal";
 // Transparent (background-removed) hero variants for the banner carousel
-import heroIndustrial from "@/assets/hero/hero-industrial.png.asset.json";
-import heroFood from "@/assets/hero/hero-food.png.asset.json";
-import heroBakery from "@/assets/hero/bakery-lineup.png.asset.json";
-import heroCompressors from "@/assets/hero/hero-compressors.png.asset.json";
-import heroAg from "@/assets/hero/hero-agricultural.png.asset.json";
-import heroRockBreaker from "@/assets/hero/hero-rock-breaker.png.asset.json";
-import heroCreamMachine from "@/assets/hero/hero-cream-machine.png.asset.json";
-import heroSnowflake from "@/assets/hero/hero-snowflake-ice.png.asset.json";
-import clientHeatOnn from "@/assets/clients/heat-onn.png.asset.json";
-import clientVinpat from "@/assets/clients/vinpat.png.asset.json";
-import clientHvf from "@/assets/clients/hvf-agency.png.asset.json";
-import clientHariOm from "@/assets/clients/hari-om.png.asset.json";
-import clientAkaal from "@/assets/clients/akaal.png.asset.json";
-import clientCreature from "@/assets/clients/creature-industry.png.asset.json";
-import clientSonar from "@/assets/clients/sonar.png.asset.json";
-import clientGtc from "@/assets/clients/gtc.png.asset.json";
+import heroIndustrial from "@/assets/hero/hero-industrial.png";
+import heroFood from "@/assets/hero/hero-food.png";
+import heroBakery from "@/assets/hero/bakery-lineup.png";
+import heroCompressors from "@/assets/hero/hero-compressors.png";
+import heroAg from "@/assets/hero/hero-agricultural.png";
+import heroRockBreaker from "@/assets/hero/hero-rock-breaker.png";
+import heroCreamMachine from "@/assets/hero/hero-cream-machine.png";
+import heroSnowflake from "@/assets/hero/hero-snowflake-ice.png";
+import clientHeatOnn from "@/assets/clients/heat-onn.png";
+import clientVinpat from "@/assets/clients/vinpat.png"; 
+import clientHvf from "@/assets/clients/hvf-agency.png";
+import clientHariOm from "@/assets/clients/hari-om.png";
+import clientAkaal from "@/assets/clients/akaal.png";
+import clientCreature from "@/assets/clients/creature-industry.png";
+import clientSonar from "@/assets/clients/sonar.png";
+import clientGtc from "@/assets/clients/gtc.png";
 import whyBannerImg from "@/assets/guardian-care.png.asset.json";
 import {
   YoutubeIcon,
