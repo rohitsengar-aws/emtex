@@ -1,5 +1,5 @@
 import { Link, useRouterState } from "@tanstack/react-router";
-import logoAsset from "@/assets/emtex-logo.png.asset.json";
+import logo from "@/assets/emtex-logo.png";
 import { useEffect, useRef, useState } from "react";
 import { ChevronDown, Globe, Home, Menu, ShieldCheck, X } from "lucide-react";
 import { CATEGORIES, productsByCategory, type Product } from "@/lib/products";
@@ -13,11 +13,11 @@ const JUSTDIAL_URL =
 function Logo({ scrolled }: { scrolled: boolean }) {
   return (
     <Link to="/" className="flex items-center">
-      <img
-        src={logoAsset.url}
-        alt="EMTEX Machinery"
-        className={`w-auto transition-all duration-300 ${scrolled ? "h-12" : "h-16"}`}
-      />
+    <img
+  src={logo}
+  alt="EMTEX Machinery"
+  className={`w-auto transition-all duration-300 ${scrolled ? "h-12" : "h-16"}`}
+/>
     </Link>
   );
 }
