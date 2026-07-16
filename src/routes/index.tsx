@@ -274,14 +274,38 @@ function HeroCarousel() {
 }
 
 const CLIENT_LOGOS = [
-  { name: "Heat Onn", src: clientHeatOnn.url },
-  { name: "Vinpat Machinery", src: clientVinpat.url },
-  { name: "HVF Agency", src: clientHvf.url },
-  { name: "Hari Om Enterprises", src: clientHariOm.url },
-  { name: "Akaal Industries", src: clientAkaal.url },
-  { name: "Creature Industry", src: clientCreature.url },
-  { name: "Sonar", src: clientSonar.url },
-  { name: "Guwahati Trade Center", src: clientGtc.url },
+  {
+    name: "Heat Onn",
+    src: clientHeatOnn,
+  },
+  {
+    name: "Vinpat Machinery",
+    src: clientVinpat,
+  },
+  {
+    name: "HVF Agency",
+    src: clientHvf,
+  },
+  {
+    name: "Hari Om Enterprises",
+    src: clientHariOm,
+  },
+  {
+    name: "Akaal Industries",
+    src: clientAkaal,
+  },
+  {
+    name: "Creature Industry",
+    src: clientCreature,
+  },
+  {
+    name: "Sonar",
+    src: clientSonar,
+  },
+  {
+    name: "Guwahati Trade Center",
+    src: clientGtc,
+  },
 ];
 
 function ClientsMarquee() {
